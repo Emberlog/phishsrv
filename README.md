@@ -1,7 +1,4 @@
 # phishsrv
-My first phishing repository..
-
-# phishsrv
 
 Single-binary Go server. Instagram-style login page. Captures credentials to
 JSONL + live terminal + optional webhook.
